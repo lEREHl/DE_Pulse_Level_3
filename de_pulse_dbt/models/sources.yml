@@ -1,0 +1,25 @@
+version: 2
+
+sources:
+  - name: de_pulse
+    schema: public
+    tables:
+      - name: raw_jobs
+        description: "Raw job postings scraped from Adzuna API"
+        columns:
+          - name: source_id
+            description: "Unique job ID from Adzuna, used for deduplication"
+          - name: title
+            description: "Job title"
+          - name: company
+            description: "Company name"
+          - name: location
+            description: "Job location"
+          - name: description
+            description: "Full job description text"
+          - name: salary_min
+            description: "Minimum salary"
+          - name: salary_max
+            description: "Maximum salary"
+          - name: scraped_at
+            description: "Timestamp when the job was scraped"

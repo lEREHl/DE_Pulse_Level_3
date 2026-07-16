@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+logs/
+raw_data/
+db/*.sqlite3
+db/*.db
+
+# dbt
+target/
+dbt_packages/
+logs/
+*.log
+
+# PyCharm/VSCode
+.idea/
+.vscode/
+.DS_Store
